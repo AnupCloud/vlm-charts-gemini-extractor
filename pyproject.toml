@@ -1,0 +1,17 @@
+[project]
+name = "invoice-usage-extractor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "docling>=2.96.1",
+    "google-adk>=2.1.0",
+    "google-generativeai>=0.8.6",
+    "pandas>=3.0.3",
+    "pandas-stubs~=3.0.3",
+    "plotly>=6.7.0",
+    "pymupdf>=1.27.2.3",
+    "python-dotenv>=1.2.2",
+    "streamlit>=1.58.0",
+]
